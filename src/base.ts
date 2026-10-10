@@ -6,9 +6,7 @@ import { styledString, type TStyledString } from "./styledString.ts";
  * Join multiple strings or styled strings into a single styled string.
  * Can be used as a function or as a template literal
  */
-export function base(
-  ...values: (string | TStyledString)[]
-): TStyledString;
+export function base(...values: (string | TStyledString)[]): TStyledString;
 export function base(
   strings: TemplateStringsArray,
   ...values: (string | TStyledString)[]

@@ -47,10 +47,7 @@ export interface TStyledString {
  * @param styles
  * @returns
  */
-export function styledString(
-  string: string,
-  styles: TConsoleStyles[],
-): TStyledString {
+export function styledString(string: string, styles: TConsoleStyles[]): TStyledString {
   let messages: string[] | null = null;
   function getMessages() {
     if (messages) {

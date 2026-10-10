@@ -8,10 +8,7 @@ import { styledString, type TStyledString } from "./styledString.ts";
  * @param styles
  * @returns A new styled string
  */
-export function applyStyles(
-  value: string | TStyledString,
-  styles: TConsoleStyles,
-): TStyledString {
+export function applyStyles(value: string | TStyledString, styles: TConsoleStyles): TStyledString {
   if (typeof value === "string") {
     if (value.includes(CSS_SUBSTITUTIONS)) {
       throw new Error("Unexpected CSS_SUBSTITUTIONS in content");

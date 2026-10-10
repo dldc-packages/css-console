@@ -9,10 +9,7 @@ import type { TStyledString } from "./styledString.ts";
 export interface TStyled {
   (...content: (string | TStyledString)[]): TStyledString;
   // template literal fn
-  (
-    strings: TemplateStringsArray,
-    ...values: (string | TStyledString)[]
-  ): TStyledString;
+  (strings: TemplateStringsArray, ...values: (string | TStyledString)[]): TStyledString;
 }
 
 /**

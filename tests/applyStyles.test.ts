@@ -1,14 +1,14 @@
-import { expect } from "@std/expect";
-import { applyStyles, styledString } from "../mod.ts";
+import { expect, test } from "vite-plus/test";
+import { applyStyles, styledString } from "@dldc/css-console";
 
-Deno.test("Basic applyStyles", () => {
+test("Basic applyStyles", () => {
   const res = applyStyles("Hello world", { color: "red" });
 
   expect(res.string).toEqual("%cHello world");
   expect(res.styles).toEqual([{ color: "red" }]);
 });
 
-Deno.test("Basic applyStyles on styledString", () => {
+test("Basic applyStyles on styledString", () => {
   const str = styledString("Hello %cworld", [{ color: "red" }]);
   const res = applyStyles(str, { color: "blue" });
 
